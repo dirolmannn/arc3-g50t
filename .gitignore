@@ -17,3 +17,4 @@ lora_*/
 # junk
 __pycache__/
 .ipynb_checkpoints/
+unsloth_compiled_cache/
